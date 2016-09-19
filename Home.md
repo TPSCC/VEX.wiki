@@ -19,3 +19,11 @@ Right Front Motor - Port 10
 ***
 Left Back Motor - Port 9
 ***
+
+##Controls##
+###Primary Motion###
+Left and right sticks control the left and right sides respectively.
+***
+###Accesories###
+Both Pneumatics are controlled with button 7U.
+***
