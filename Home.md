@@ -1,5 +1,5 @@
 #Pennington Robotics Wiki#
-I have no clue what we could use this wiki for.
+If you are working on mechanical design and do not want to read through the code, here is how you will know where things need to be plugged in.
 
 
 ##Electronics Wiring Guide##
