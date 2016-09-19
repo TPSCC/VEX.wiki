@@ -1,2 +1,2 @@
 #Pennington Robotics Wiki#
-##Team 9490##
+I have no clue what we could use this wiki for.
