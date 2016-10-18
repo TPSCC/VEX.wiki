@@ -1,0 +1,1 @@
+Just so everyone knows, do NOT trust a pre-release version with a competition robot. It is not guaranteed to  work.
